@@ -117,6 +117,15 @@
     "en_stock": true
   },
   {
+    "nombre": "Paletero Adidas Protour 3.5 Rosa",
+    "categoria": "bolsos",
+    "url": "https://www.metapadel.com.ar/productos/paletero-adidas-protour-3-5-rosa-o6yoq/?entry_path=category&entry_category_id=20865461",
+    "imagen": "https://acdn-us.mitiendanube.com/stores/003/106/548/products/bolsoadidasprotour3-5_2_rosa-3104eaf9b05c2ae41917914463372965-480-0.webp",
+    "precio_origen": 318000.0,
+    "precio_final": 254400.0,
+    "en_stock": true
+  },
+  {
     "nombre": "Mochila Adidas Multigame 3.5",
     "categoria": "bolsos",
     "url": "https://www.metapadel.com.ar/productos/mochila-adidas-multigame-3-5-k9d3z/?entry_path=category&entry_category_id=20865461",
@@ -129,7 +138,7 @@
     "nombre": "Paletero Varlion Summum Cobre",
     "categoria": "bolsos",
     "url": "https://www.metapadel.com.ar/productos/paletero-varlion-summum-cobre/?entry_path=category&entry_category_id=20865461",
-    "imagen": "https://acdn-us.mitiendanube.com/stores/003/106/548/products/1f12849d257b93ded9b169904789703951cc22bed920db88f14d1699047914515610241024-b6353c6ef89da8279417914284063215-480-0.webp",
+    "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
     "precio_origen": 120000.0,
     "precio_final": 96000.0,
     "en_stock": true
@@ -141,15 +150,6 @@
     "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
     "precio_origen": 150000.0,
     "precio_final": 120000.0,
-    "en_stock": true
-  },
-  {
-    "nombre": "Paletero Adidas Protour 3.5 Rosa",
-    "categoria": "bolsos",
-    "url": "https://www.metapadel.com.ar/productos/paletero-adidas-protour-3-5-rosa-o6yoq/?entry_path=category&entry_category_id=20865461",
-    "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
-    "precio_origen": 318000.0,
-    "precio_final": 254400.0,
     "en_stock": true
   },
   {
