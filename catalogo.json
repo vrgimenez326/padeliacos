@@ -441,6 +441,15 @@
     "en_stock": true
   },
   {
+    "nombre": "Paletero Sane Pro Sport Blanco",
+    "categoria": "bolsos",
+    "url": "https://www.metapadel.com.ar/productos/paletero-sane-pro-sport-blanco/?entry_path=category&entry_category_id=20865461",
+    "imagen": "https://acdn-us.mitiendanube.com/stores/003/106/548/products/bolsosaneprosportblanco_1-18124aa5789b0b976317914367601257-480-0.webp",
+    "precio_origen": 93400.0,
+    "precio_final": 74720.0,
+    "en_stock": true
+  },
+  {
     "nombre": "Mochila Nox AT10 Team",
     "categoria": "bolsos",
     "url": "https://www.metapadel.com.ar/productos/mochila-nox-at10-team/?entry_path=category&entry_category_id=20865461",
@@ -453,7 +462,7 @@
     "nombre": "Paletero Varlion Summum Pro Cobre",
     "categoria": "bolsos",
     "url": "https://www.metapadel.com.ar/productos/paletero-varlion-summum-pro-cobre/?entry_path=category&entry_category_id=20865461",
-    "imagen": "https://acdn-us.mitiendanube.com/stores/003/106/548/products/paleterovarlionsummumprocobre_8-27470ba5b1fe73c05f17914366019500-480-0.webp",
+    "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
     "precio_origen": 170000.0,
     "precio_final": 136000.0,
     "en_stock": true
@@ -519,15 +528,6 @@
     "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
     "precio_origen": 89355.0,
     "precio_final": 71484.0,
-    "en_stock": true
-  },
-  {
-    "nombre": "Paletero Sane Pro Sport Blanco",
-    "categoria": "bolsos",
-    "url": "https://www.metapadel.com.ar/productos/paletero-sane-pro-sport-blanco/?entry_path=category&entry_category_id=20865461",
-    "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
-    "precio_origen": 93400.0,
-    "precio_final": 74720.0,
     "en_stock": true
   },
   {
@@ -1329,24 +1329,6 @@
     "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
     "precio_origen": 72200.0,
     "precio_final": 57760.0,
-    "en_stock": false
-  },
-  {
-    "nombre": "Paletero Wilson Bela Super Tour Padel Blanco",
-    "categoria": "bolsos",
-    "url": "https://www.metapadel.com.ar/productos/paletero-wilson-bela-super-tour-padel-blanco/?entry_path=category&entry_category_id=20865461",
-    "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
-    "precio_origen": 337000.0,
-    "precio_final": 269600.0,
-    "en_stock": false
-  },
-  {
-    "nombre": "Bolso Sane Pro Elegance Blanco",
-    "categoria": "bolsos",
-    "url": "https://www.metapadel.com.ar/productos/bolso-sane-pro-elegance-blanco/?entry_path=category&entry_category_id=20865461",
-    "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
-    "precio_origen": 105400.0,
-    "precio_final": 84320.0,
     "en_stock": false
   },
   {
