@@ -72,6 +72,15 @@
     "en_stock": true
   },
   {
+    "nombre": "Paletero Nox Pro Series Blanco",
+    "categoria": "bolsos",
+    "url": "https://www.metapadel.com.ar/productos/paletero-nox-pro-series-blanco/?entry_path=category&entry_category_id=20865461",
+    "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "precio_origen": 232155.0,
+    "precio_final": 185724.0,
+    "en_stock": true
+  },
+  {
     "nombre": "Paletero Nox Open Series Marron",
     "categoria": "bolsos",
     "url": "https://www.metapadel.com.ar/productos/paletero-nox-open-series-marron/?entry_path=category&entry_category_id=20865461",
@@ -96,15 +105,6 @@
     "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
     "precio_origen": 150000.0,
     "precio_final": 120000.0,
-    "en_stock": true
-  },
-  {
-    "nombre": "Paletero Nox Pro Series Blanco",
-    "categoria": "bolsos",
-    "url": "https://www.metapadel.com.ar/productos/paletero-nox-pro-series-blanco/?entry_path=category&entry_category_id=20865461",
-    "imagen": "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
-    "precio_origen": 232155.0,
-    "precio_final": 185724.0,
     "en_stock": true
   },
   {
